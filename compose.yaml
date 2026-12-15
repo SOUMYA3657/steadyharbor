@@ -1,0 +1,15 @@
+name: steadyharbor-independent
+services:
+  workspace:
+    build: .
+    init: true
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    ports: ["127.0.0.1:8922:8920"]
+    healthcheck:
+      test: ["CMD","python","-c","from urllib.request import urlopen; urlopen('http://127.0.0.1:8920/api/v1/health',timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

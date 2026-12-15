@@ -1,0 +1,13 @@
+# Provenance and third-party components
+
+This edition was written from a functional brief informed by an earlier Saha-derived prototype. The earlier code was available for inspection. This is not a claim of a legally certified clean-room process. The new repository uses independently written application code, tests, documentation, prompts and SVG designs. It contains no earlier project archive, account implementation, branded image or source file. The working name SteadyHarbor was retained at the owner's request. Name and trademark clearance have not been performed.
+
+## Sources
+
+The [reading catalog](server/readings.json) contains short educational paraphrases and project translations linked to the relevant publisher pages. Sources include [NIAAA on cravings](https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings), [NIAAA on setbacks](https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/recovering-drinking-episode-when-your-goal-quit), [Smokefree.gov](https://smokefree.gov/challenges-when-quitting/cravings-triggers/how-manage-cravings), [NIMH on self-care](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health), [NIMH on anxiety](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet), [CDC on stress](https://www.cdc.gov/mental-health/living-with/index.html), [CDC on sleep](https://www.cdc.gov/sleep/about/index.html), [CDC on treatment](https://www.cdc.gov/overdose-prevention/treatment/index.html), [SAMHSA on peers](https://www.samhsa.gov/substance-use/recovery/peer-support-workers) and [SAMHSA on family support](https://www.samhsa.gov/find-support/helping-someone). These agencies have not reviewed or endorsed the project. Verify links and translation accuracy before broader distribution.
+
+## Dependency boundaries
+
+[MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) and [Qwen](https://ollama.com/library/qwen2.5:1.5b) are optional third-party models. The local development setup reused checksum-verified public MiniLM assets and a locally installed Ollama model. No weights or model caches are included in the repository or preview. Respect the terms of the specific versions used.
+
+Python packages, Capacitor, Playwright, build tooling and container base images retain their respective licenses. The static preview uses browser fonts and includes no third-party client library. Review license and notice obligations before shipping binaries or images. No blanket license is granted here. Choose a project license separately if you intend to permit reuse.

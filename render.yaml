@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: steadyharbor-retreat
+    runtime: static
+    autoDeployTrigger: "off"
+    buildCommand: python3 tools/preview.py
+    staticPublishPath: ./artifacts/preview
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'none'; style-src 'self'; img-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>SteadyHarbor · Your daily retreat</title>
+    <link rel="icon" href="crest.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="runtime.js" defer></script>
+    <script src="rules.js" defer></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell bar">
+        <div class="row">
+          <button
+            id="compact"
+            aria-label="Toggle navigation"
+            aria-expanded="true"
+          >
+            ☰</button
+          ><button class="brand" data-go="today">
+            <img src="crest.svg" alt="" width="40" />SteadyHarbor
+          </button>
+        </div>
+        <nav>
+          <button data-go="today">Today</button
+          ><button data-go="talk">Companion</button
+          ><button data-go="track">Progress</button
+          ><button data-go="library">Library</button
+          ><button data-go="sample">Demo</button>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Change theme">◐</button
+          ><button id="privacy">Privacy</button
+          ><button id="reset">New session</button>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <section id="welcome">
+        <small id="date"></small>
+        <h1>Take a breath.<br /><em>Find your bearings.</em></h1>
+        <p>Make a little space for yourself today.</p>
+      </section>
+      <div id="desk">
+        <section id="talk" class="panel">
+          <div class="line">
+            <h2>Companion</h2>
+            <div class="row">
+              <select id="mode" aria-label="Conversation mode">
+                <option value="guided">Guided</option></select
+              ><button
+                id="expand"
+                title="Expand conversation"
+                aria-label="Expand conversation"
+              >
+                ⤢
+              </button>
+            </div>
+          </div>
+          <p id="modeInfo"></p>
+          <div id="stream" role="log" aria-live="polite"></div>
+          <div class="row" id="starters"></div>
+          <form id="send">
+            <textarea
+              id="draft"
+              aria-label="Message"
+              rows="2"
+              maxlength="2000"
+              placeholder="What’s on your mind?"
+              required
+            ></textarea
+            ><button class="primary" aria-label="Send message">↑</button>
+          </form>
+          <div class="row options">
+            <select id="lang" aria-label="Language">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी</option>
+              <option value="bn">বাংলা</option>
+            </select>
+            <select id="style" aria-label="Response style">
+              <option value="auto">Adaptive</option>
+              <option value="reflect">Reflect</option>
+              <option value="plan">Plan a step</option>
+            </select>
+            <button id="mic">Dictate</button
+            ><button id="read">Read aloud</button
+            ><button id="stop" hidden>Stop</button>
+          </div>
+          <label id="share" hidden
+            ><input type="checkbox" id="memory" /> Include up to eight recent
+            turns. Changing this clears chat.</label
+          >
+          <p id="feedback" role="status"></p>
+        </section>
+        <aside id="today">
+          <section class="panel">
+            <small>DAILY CHECK-IN</small>
+            <h2>How are you feeling?</h2>
+            <div id="faces"></div>
+            <p id="moodMsg"></p>
+            <button class="link" data-go="track">See my week →</button>
+          </section>
+          <section class="panel calm">
+            <small>YOUR TOOLKIT</small
+            ><button class="tile" id="ground">
+              <span>◎</span> Five senses <i>→</i></button
+            ><button class="tile" id="scratch">
+              <span>✎</span> Quick notes <i>→</i></button
+            ><button class="tile" id="help">
+              <span>♡</span> Find support <i>→</i>
+            </button>
+          </section>
+        </aside>
+      </div>
+      <section id="track" hidden></section>
+      <section id="library" class="panel" hidden>
+        <small>EVIDENCE LIBRARY</small>
+        <h1>Explore a topic</h1>
+        <p>Search sends only the query and language to this server.</p>
+        <form id="search" class="row">
+          <input
+            id="term"
+            placeholder="Try sleep or peer support"
+            aria-label="Search readings"
+            minlength="2"
+            maxlength="512"
+            required
+          /><button class="primary">Search</button>
+        </form>
+        <div class="row" id="topics"></div>
+        <div id="results" aria-live="polite"></div>
+      </section>
+      <section id="sample" class="panel" hidden></section>
+      <footer>
+        <button id="otherPrivacy" class="link">Privacy</button> · Automated
+        reflection tool · No emergency monitoring or medical care
+        <button class="link" id="safety">Get help</button>
+      </footer>
+    </main>
+    <dialog id="modal">
+      <button id="close" aria-label="Close">×</button>
+      <div id="body"></div>
+    </dialog>
+  </body>
+</html>

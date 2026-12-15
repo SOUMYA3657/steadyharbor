@@ -1,0 +1,13 @@
+{
+  "name": "steadyharbor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/client.test.js",
+    "browser": "playwright test tests/browser.spec.js --workers=1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "prettier": "3.8.1"
+  }
+}

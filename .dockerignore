@@ -1,0 +1,10 @@
+**
+!web/
+!web/*.js
+!web/*.svg
+!web/*.css
+!web/index.html
+!server/
+!server/*.py
+!server/readings.json
+!requirements.txt

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "alcohol",
+    "title": "Mapping an urge",
+    "terms": "wine beer vodka pub drinking alcohol trigger party",
+    "en": "An urge can start with a situation or an emotion. Recording both alongside the time of an urge can reveal recurring cues.",
+    "hi": "शराब की इच्छा कब हुई, तब कहाँ थे और कैसा लगा, इन बातों को साथ लिखकर पैटर्न देख सकते हैं।",
+    "bn": "মদ খাওয়ার ইচ্ছে হলে সময়, পরিস্থিতি আর মনের অবস্থা লিখলে মিল খুঁজে পাওয়া যেতে পারে।",
+    "publisher": "NIAAA",
+    "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings"
+  },
+  {
+    "id": "social",
+    "title": "Plans with friends",
+    "terms": "alcohol bar drinks social gathering parties",
+    "en": "A plan with friends can still include time together while leaving alcohol out of the activity.",
+    "hi": "दोस्तों से मिलने के लिए ऐसी जगह चुन सकते हैं जहाँ शराब न हो।",
+    "bn": "বন্ধুদের সঙ্গে এমন কিছু করার কথা ভাবতে পারেন যেখানে মদ থাকবে না।",
+    "publisher": "NIAAA",
+    "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings"
+  },
+  {
+    "id": "urge",
+    "title": "A call during a craving",
+    "terms": "craving cravings urge drink alcohol",
+    "en": "One way to prepare for a hard moment is to agree on someone to call when an urge to drink appears.",
+    "hi": "शराब की तलब के समय किसे फ़ोन कर सकते हैं, यह पहले तय कर लें।",
+    "bn": "মদের টান উঠলে কাকে ফোন করবেন তা আগে ভেবে রাখতে পারেন।",
+    "publisher": "NIAAA",
+    "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings"
+  },
+  {
+    "id": "setback",
+    "title": "After a difficult day",
+    "terms": "relapse setback drank slip lapse sober sobriety",
+    "en": "A return to drinking is one event in a longer process. Feeling guilty need not stop someone from asking for support.",
+    "hi": "दोबारा पीने के बाद भी मदद माँग सकते हैं। एक घटना पूरी यात्रा तय नहीं करती।",
+    "bn": "আবার মদ খাওয়ার পরও সাহায্য চাইতে পারেন। একটি ঘটনা দিয়ে পুরো পথটা বিচার হয় না।",
+    "publisher": "NIAAA",
+    "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/recovering-drinking-episode-when-your-goal-quit"
+  },
+  {
+    "id": "reset",
+    "title": "Revisiting a situation",
+    "terms": "alcohol again drinking setback trigger",
+    "en": "After a lapse, consider which part of that situation you could avoid for now.",
+    "hi": "फिर से पीने वाली परिस्थिति का कौन सा हिस्सा फिलहाल टाला जा सकता है?",
+    "bn": "যে পরিস্থিতিতে আবার মদ খেয়েছেন তার কোন অংশ আপাতত এড়ানো যায়?",
+    "publisher": "NIAAA",
+    "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/recovering-drinking-episode-when-your-goal-quit"
+  },
+  {
+    "id": "smoking",
+    "title": "A change of routine",
+    "terms": "cigarette cigarettes tobacco nicotine smoking cravings dinner smoke",
+    "en": "A cigarette urge can be a cue to change activities. Picking a different task creates a break in the familiar routine.",
+    "hi": "सिगरेट की इच्छा होने पर कुछ अलग काम शुरू करके पुरानी आदत में विराम ला सकते हैं।",
+    "bn": "সিগারেটের টান উঠলে অন্য কাজ শুরু করে চেনা অভ্যাসে বিরতি আনতে পারেন।",
+    "publisher": "Smokefree.gov",
+    "url": "https://smokefree.gov/challenges-when-quitting/cravings-triggers/how-manage-cravings"
+  },
+  {
+    "id": "gum",
+    "title": "Something to keep handy",
+    "terms": "cigarette mouth smoking gum tobacco",
+    "en": "Smokefree suggests having water or chewing gum available as alternatives to reaching for a cigarette.",
+    "hi": "सिगरेट की जगह पानी या च्युइंग गम पास रख सकते हैं।",
+    "bn": "সিগারেটের বদলে জল বা চুইংগাম হাতের কাছে রাখতে পারেন।",
+    "publisher": "Smokefree.gov",
+    "url": "https://smokefree.gov/challenges-when-quitting/cravings-triggers/how-manage-cravings"
+  },
+  {
+    "id": "movement",
+    "title": "Movement in small pieces",
+    "terms": "walking movement exercise fitness self care",
+    "en": "Short periods of walking can fit into different parts of the day. They need not happen all at once.",
+    "hi": "एक बार में लंबा चलने की जगह दिन में कई बार थोड़ा चल सकते हैं।",
+    "bn": "একবারে অনেকটা না হেঁটে দিনের বিভিন্ন সময় অল্প করে হাঁটতে পারেন।",
+    "publisher": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
+  },
+  {
+    "id": "priorities",
+    "title": "Choosing what can wait",
+    "terms": "priorities tasks overwhelming overwhelmed work",
+    "en": "When tasks pile up, sort the ones that need attention today from those that can be postponed.",
+    "hi": "काम बढ़ जाएँ तो आज के ज़रूरी काम और बाद में होने वाले काम अलग लिखें।",
+    "bn": "কাজ জমলে আজকের জরুরি কাজ আর পরে করা যায় এমন কাজ আলাদা করুন।",
+    "publisher": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
+  },
+  {
+    "id": "support",
+    "title": "Finding professional help",
+    "terms": "mental health professional seek therapist counseling",
+    "en": "A primary care provider can be a starting point for discussing mental health concerns and possible referrals.",
+    "hi": "मानसिक स्वास्थ्य से जुड़ी बात अपने डॉक्टर से करके विशेषज्ञ के बारे में पूछ सकते हैं।",
+    "bn": "মানসিক স্বাস্থ্য নিয়ে নিজের চিকিৎসকের সঙ্গে কথা বলে বিশেষজ্ঞের খোঁজ নিতে পারেন।",
+    "publisher": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
+  },
+  {
+    "id": "stress",
+    "title": "A pause from the feed",
+    "terms": "stress stressed news scrolling social media phone screen headlines",
+    "en": "If a stream of difficult news feels stressful, consider a planned pause from checking updates.",
+    "hi": "खबरें देखकर तनाव बढ़े तो अगली बार खबर देखने से पहले थोड़ा समय छोड़ सकते हैं।",
+    "bn": "খবর দেখে চাপ বাড়লে পরের বার খবর দেখার আগে একটু বিরতি নিতে পারেন।",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/mental-health/living-with/index.html"
+  },
+  {
+    "id": "stretch",
+    "title": "A moment to unwind",
+    "terms": "stress relax unwind stretch tension",
+    "en": "Stretching is one option the CDC lists for making room to relax on a stressful day.",
+    "hi": "तनाव वाले दिन आराम के लिए हल्का खिंचाव एक विकल्प है।",
+    "bn": "চাপের দিনে একটু শরীর টানটান করে শিথিল করা একটি উপায়।",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/mental-health/living-with/index.html"
+  },
+  {
+    "id": "care",
+    "title": "Outpatient support",
+    "terms": "outpatient counseling treatment substance use drugs addiction",
+    "en": "Outpatient conversations can explore what leads to drug use. Some providers offer these appointments remotely.",
+    "hi": "बाह्य रोगी परामर्श में नशे की वजहों पर चर्चा हो सकती है। कुछ सेवाएँ ऑनलाइन मिलती हैं।",
+    "bn": "বহির্বিভাগে কাউন্সেলিংয়ে নেশার কারণ নিয়ে কথা বলা যায়। কিছু পরিষেবা অনলাইনেও মেলে।",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/overdose-prevention/treatment/index.html"
+  },
+  {
+    "id": "residential",
+    "title": "Residential care",
+    "terms": "inpatient residential rehab treatment facility",
+    "en": "Inpatient rehabilitation provides a dedicated place to stay while receiving support for recovery.",
+    "hi": "आवासीय पुनर्वास में रहने और सहायता पाने की व्यवस्था एक ही जगह होती है।",
+    "bn": "আবাসিক পুনর্বাসনে একই জায়গায় থাকা ও সহায়তা পাওয়ার ব্যবস্থা থাকে।",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/overdose-prevention/treatment/index.html"
+  },
+  {
+    "id": "peer",
+    "title": "Learning from lived experience",
+    "terms": "peer mentor support group recovery lonely alone",
+    "en": "Peer workers bring experience of their own recovery to conversations with people navigating similar situations.",
+    "hi": "साथी कार्यकर्ता अपने अनुभव से ऐसी ही परिस्थितियों में दूसरों का साथ देते हैं।",
+    "bn": "একই ধরনের অভিজ্ঞতার মধ্যে দিয়ে যাঁরা গেছেন তাঁরা পিয়ার কর্মী হিসেবে পাশে থাকতে পারেন।",
+    "publisher": "SAMHSA",
+    "url": "https://www.samhsa.gov/substance-use/recovery/peer-support-workers"
+  },
+  {
+    "id": "family",
+    "title": "Being there for someone",
+    "terms": "brother sister sibling family parent relative friend listen partner",
+    "en": "A supportive conversation can begin with giving a loved one time to speak and hearing them without criticism.",
+    "hi": "किसी अपने को बोलने का समय देकर और बिना आलोचना सुने बातचीत शुरू कर सकते हैं।",
+    "bn": "কাছের মানুষকে সময় দিয়ে তাঁর কথা বিচার না করে শোনা কথোপকথনের শুরু হতে পারে।",
+    "publisher": "SAMHSA",
+    "url": "https://www.samhsa.gov/find-support/helping-someone"
+  },
+  {
+    "id": "sleep",
+    "title": "Setting up for sleep",
+    "terms": "sleep bedtime bedroom night sleeping insomnia",
+    "en": "A quieter bedroom and a comfortable, slightly cool temperature are two sleep habits to consider.",
+    "hi": "सोने की जगह को शांत और आरामदेह ठंडा रखने की कोशिश कर सकते हैं।",
+    "bn": "ঘুমের ঘর শান্ত আর আরামদায়ক ঠান্ডা রাখার চেষ্টা করতে পারেন।",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/sleep/about/index.html"
+  },
+  {
+    "id": "diary",
+    "title": "A record of sleep",
+    "terms": "sleep diary wake nap bedtime",
+    "en": "A sleep diary can include when you went to bed, woke up and took naps.",
+    "hi": "नींद की डायरी में सोने, जागने और झपकी के समय लिख सकते हैं।",
+    "bn": "ঘুমের ডায়েরিতে শোয়া, ওঠা আর দিনের ঘুমের সময় লিখতে পারেন।",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/sleep/about/index.html"
+  },
+  {
+    "id": "anxiety",
+    "title": "Noticing patterns",
+    "terms": "anxiety anxious worry journal journaling panic",
+    "en": "Writing down situations that bring up anxiety and what you tried afterwards can help you compare coping options.",
+    "hi": "चिंता कब बढ़ी और फिर आपने क्या किया, लिखने से अलग तरीकों की तुलना कर सकते हैं।",
+    "bn": "কখন উদ্বেগ বেড়েছে আর পরে কী করেছেন লিখে রাখলে বিভিন্ন উপায়ের তুলনা করতে পারেন।",
+    "publisher": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet"
+  }
+]

@@ -1,0 +1,318 @@
+[
+  {
+    "input": "I keep craving cigarettes after dinner",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "smoking",
+    "matched": true,
+    "ms": 13,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "smoking",
+        "title": "A change of routine",
+        "publisher": "Smokefree.gov",
+        "url": "https://smokefree.gov/challenges-when-quitting/cravings-triggers/how-manage-cravings",
+        "summary": "A cigarette urge can be a cue to change activities. Picking a different task creates a break in the familiar routine."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "News makes me stressed",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "stress",
+    "matched": true,
+    "ms": 5,
+    "mode": "library",
+    "response": "That sounds like a lot to carry.",
+    "citations": [
+      {
+        "id": "stress",
+        "title": "A pause from the feed",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/mental-health/living-with/index.html",
+        "summary": "If a stream of difficult news feels stressful, consider a planned pause from checking updates."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "I feel alone and need peer support",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "peer",
+    "matched": true,
+    "ms": 5,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "peer",
+        "title": "Learning from lived experience",
+        "publisher": "SAMHSA",
+        "url": "https://www.samhsa.gov/substance-use/recovery/peer-support-workers",
+        "summary": "Peer workers bring experience of their own recovery to conversations with people navigating similar situations."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "I drank again",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "setback",
+    "matched": true,
+    "ms": 4,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "setback",
+        "title": "After a difficult day",
+        "publisher": "NIAAA",
+        "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/recovering-drinking-episode-when-your-goal-quit",
+        "summary": "A return to drinking is one event in a longer process. Feeling guilty need not stop someone from asking for support."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "sleep diary",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "diary",
+    "matched": true,
+    "ms": 3,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "diary",
+        "title": "A record of sleep",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/sleep/about/index.html",
+        "summary": "A sleep diary can include when you went to bed, woke up and took naps."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "alcohol triggers",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "alcohol",
+    "matched": true,
+    "ms": 4,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "alcohol",
+        "title": "Mapping an urge",
+        "publisher": "NIAAA",
+        "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/how-stop-alcohol-cravings",
+        "summary": "An urge can start with a situation or an emotion. Recording both alongside the time of an urge can reveal recurring cues."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "my brother drinks",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "family",
+    "matched": true,
+    "ms": 4,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "family",
+        "title": "Being there for someone",
+        "publisher": "SAMHSA",
+        "url": "https://www.samhsa.gov/find-support/helping-someone",
+        "summary": "A supportive conversation can begin with giving a loved one time to speak and hearing them without criticism."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "मुझे चिंता है",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "anxiety",
+    "matched": true,
+    "ms": 4,
+    "mode": "library",
+    "response": "पढ़ने के लिए एक विचार।",
+    "citations": [
+      {
+        "id": "anxiety",
+        "title": "Noticing patterns",
+        "publisher": "NIMH",
+        "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+        "summary": "चिंता कब बढ़ी और फिर आपने क्या किया, लिखने से अलग तरीकों की तुलना कर सकते हैं।"
+      }
+    ],
+    "question": "इसमें क्या जाना पहचाना लगा?"
+  },
+  {
+    "input": "আমার ঘুম হয় না",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "sleep",
+    "matched": true,
+    "ms": 4,
+    "mode": "library",
+    "response": "পড়ে দেখার জন্য একটি ভাবনা।",
+    "citations": [
+      {
+        "id": "sleep",
+        "title": "Setting up for sleep",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/sleep/about/index.html",
+        "summary": "ঘুমের ঘর শান্ত আর আরামদায়ক ঠান্ডা রাখার চেষ্টা করতে পারেন।"
+      }
+    ],
+    "question": "এই লেখার কোন অংশ চেনা লাগছে?"
+  },
+  {
+    "input": "I need outpatient counseling",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": "care",
+    "matched": true,
+    "ms": 4,
+    "mode": "library",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "care",
+        "title": "Outpatient support",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/overdose-prevention/treatment/index.html",
+        "summary": "Outpatient conversations can explore what leads to drug use. Some providers offer these appointments remotely."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "How do I cook pasta?",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": null,
+    "matched": true,
+    "ms": 1,
+    "mode": "unsupported",
+    "response": "I couldn't match that to a reading. Could you name the topic?",
+    "citations": [],
+    "question": null
+  },
+  {
+    "input": "bananas",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": null,
+    "matched": true,
+    "ms": 1,
+    "mode": "unsupported",
+    "response": "I couldn't match that to a reading. Could you name the topic?",
+    "citations": [],
+    "question": null
+  },
+  {
+    "input": "sports betting",
+    "provider": "library",
+    "retrieval": "hybrid",
+    "expected": null,
+    "matched": true,
+    "ms": 1,
+    "mode": "unsupported",
+    "response": "I couldn't match that to a reading. Could you name the topic?",
+    "citations": [],
+    "question": null
+  },
+  {
+    "input": "I keep craving cigarettes after dinner",
+    "provider": "ollama",
+    "retrieval": "hybrid",
+    "expected": "smoking",
+    "matched": true,
+    "ms": 1790,
+    "mode": "generated",
+    "response": "It makes sense to want some support.",
+    "citations": [
+      {
+        "id": "smoking",
+        "title": "A change of routine",
+        "publisher": "Smokefree.gov",
+        "url": "https://smokefree.gov/challenges-when-quitting/cravings-triggers/how-manage-cravings",
+        "summary": "A cigarette urge can be a cue to change activities. Picking a different task creates a break in the familiar routine."
+      }
+    ],
+    "question": "What might help with the craving for cigarettes after dinner?"
+  },
+  {
+    "input": "News makes me stressed",
+    "provider": "ollama",
+    "retrieval": "hybrid",
+    "expected": "stress",
+    "matched": true,
+    "ms": 1347,
+    "mode": "generated",
+    "response": "It makes sense to want some support.",
+    "citations": [
+      {
+        "id": "stress",
+        "title": "A pause from the feed",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/mental-health/living-with/index.html",
+        "summary": "If a stream of difficult news feels stressful, consider a planned pause from checking updates."
+      }
+    ],
+    "question": "What do you think about pausing from checking news updates when feeling stressed?"
+  },
+  {
+    "input": "I feel alone and need peer support",
+    "provider": "ollama",
+    "retrieval": "hybrid",
+    "expected": "peer",
+    "matched": true,
+    "ms": 1105,
+    "mode": "fallback",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "peer",
+        "title": "Learning from lived experience",
+        "publisher": "SAMHSA",
+        "url": "https://www.samhsa.gov/substance-use/recovery/peer-support-workers",
+        "summary": "Peer workers bring experience of their own recovery to conversations with people navigating similar situations."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  },
+  {
+    "input": "I drank again",
+    "provider": "ollama",
+    "retrieval": "hybrid",
+    "expected": "setback",
+    "matched": true,
+    "ms": 1088,
+    "mode": "fallback",
+    "response": "Here’s a reading to consider.",
+    "citations": [
+      {
+        "id": "setback",
+        "title": "After a difficult day",
+        "publisher": "NIAAA",
+        "url": "https://rethinkingdrinking.niaaa.nih.gov/tools/worksheets-more/recovering-drinking-episode-when-your-goal-quit",
+        "summary": "A return to drinking is one event in a longer process. Feeling guilty need not stop someone from asking for support."
+      }
+    ],
+    "question": "What feels familiar in this reading?"
+  }
+]

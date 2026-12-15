@@ -1,0 +1,39 @@
+name: Publish portfolio
+on:
+  workflow_dispatch:
+    inputs:
+      consent:
+        description: Publish the four-file public preview from main
+        type: boolean
+        required: true
+        default: false
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/main' && inputs.consent
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 tools/preview.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: artifacts/preview
+  release:
+    needs: assemble
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: publish
