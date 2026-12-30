@@ -1,5 +1,7 @@
 # SteadyHarbor
 
+[Open SteadyHarbor on desktop or mobile](https://steadyharbor.pariasoumyadip95-285.workers.dev)
+
 **A private space for reflection, with a small evidence library and optional local AI.**
 
 SteadyHarbor combines a no-account workspace, a personal logbook and source-linked retrieval. You can use written prompts locally, inspect an educational reading or ask a local language model for a follow-up question. The prototype cannot diagnose, monitor emergencies or replace professional care. Use fictional data when demonstrating it.
@@ -84,3 +86,17 @@ The automated suite covers 40 Python tests, three JavaScript tests and eleven Ch
 | [.github/workflows](.github/workflows/) | Continuous integration and explicitly triggered Pages deployment |
 
 The working title is SteadyHarbor. This implementation was written separately using the earlier project’s feature goals. See [provenance and review notes](NOTICE.md). No open-source license has been selected.
+
+## Updating the public website
+
+The Cloudflare Worker serves static assets. Guided chat and multilingual keyword lookup run in the browser. Semantic retrieval and model generation require the separate server edition. This deployment is independent of GitHub pushes.
+
+1. Run `python tools/cloudflare.py` from the repository root.
+2. Extract `artifacts/SteadyHarbor-Cloudflare.zip` into a new empty folder. Verify that index.html and _headers are directly inside it.
+3. In Cloudflare Workers & Pages, open steadyharbor and choose New deployment. Upload only that extracted folder and deploy.
+4. With Chrome and the npm development dependencies installed, verify the public site in PowerShell.
+
+```powershell
+$env:CF_TEST_URL = 'https://steadyharbor.pariasoumyadip95-285.workers.dev'
+npx playwright test tests/cloudflare.spec.js --workers=1
+```

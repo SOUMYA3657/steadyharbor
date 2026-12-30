@@ -110,7 +110,9 @@ $("privacy").onclick = $("otherPrivacy").onclick = () =>
     "Your choices",
     node(
       "p",
-      "Guided chat runs here. Library and model modes send text to the server. Ollama runs on that server. OpenAI sends text to an external service. Memory shares up to eight prior messages when enabled.",
+      window.harborLibrary
+        ? "Chat and Library searches run in this browser. Opening a source visits another website."
+        : "Guided chat runs here. Library and model modes send text to the server. Ollama runs on that server. OpenAI sends text to an external service. Memory shares up to eight prior messages when enabled.",
     ),
     node(
       "p",
@@ -228,6 +230,7 @@ function show(text, user = false, reading = null, question = "", label = "") {
   return card;
 }
 async function request(path, data) {
+  if (window.harborLibrary) return window.harborLibrary(path, data);
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), data ? 37000 : 4000);
   try {
@@ -262,7 +265,9 @@ function clear() {
     mode() === "guided"
       ? "Written prompts · Stays on this device"
       : mode() === "library"
-        ? "Cited readings · Searches the server"
+        ? window.harborLibrary
+          ? "Cited readings on this device"
+          : "Cited readings · Searches the server"
         : mode() === "ollama"
           ? "Local AI on the server · Check the source"
           : "External AI · Sends text to OpenAI";
@@ -546,6 +551,9 @@ $("reset").onclick = () => {
 render(info);
 visit("today");
 clear();
+if (window.harborLibrary)
+  $("library").querySelector("p").textContent =
+    "Search by keyword on this device.";
 if (window.localOnly) {
   $("search").hidden = true;
   $("topics").hidden = true;
